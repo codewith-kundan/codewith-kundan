@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 294" width="960" height="294">
+  <defs>
+    <clipPath id="termClip"><rect x="1" y="1" width="958" height="292" rx="16"/></clipPath>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace; white-space: pre; }
+      @keyframes scanMove { 0% { transform: translateY(-48px); } 100% { transform: translateY(342px); } }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      .scanline { animation: scanMove 7s linear infinite; }
+      .blink { animation: blink 1s step-end infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect x="0" y="0" width="960" height="294" fill="#0c0e13"/>
+
+    <!-- Top Terminal Bar -->
+    <rect x="0" y="0" width="960" height="46" fill="#131720"/>
+    <line x1="0" y1="46" x2="960" y2="46" stroke="#242a38" stroke-width="1"/>
+    <text x="28" y="28" fill="#8892a4" font-size="12" font-weight="700" letter-spacing="1.4" class="mono">01 // PROFILE &amp; SYSTEM</text>
+    <text x="932" y="28" text-anchor="end" font-size="12.5" font-weight="700" class="mono"><tspan fill="#38bdf8">codewith-kundan</tspan><tspan fill="#5a6478">@</tspan><tspan fill="#f59e0b">nitr</tspan></text>
+
+    <rect x="0" y="0" width="960" height="46" fill="url(#scanGrad)" class="scanline"/>
+
+    <!-- Center Divider -->
+    <line x1="480" y1="64" x2="480" y2="226" stroke="#242a38" stroke-width="1"/>
+
+    <!-- Two Clean Typographic Columns -->
+    <circle cx="33" cy="79.5" r="2.6" fill="#38bdf8"/>
+    <text x="46" y="84" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">NAME</text>
+    <text x="458" y="84" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">Kundan Prasad Raut</text>
+    <line x1="28" y1="96" x2="458" y2="96" stroke="#1b202c" stroke-width="1"/>
+    <circle cx="33" cy="112.5" r="2.6" fill="#38bdf8"/>
+    <text x="46" y="117" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">CAMPUS</text>
+    <text x="458" y="117" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">NIT Rourkela</text>
+    <line x1="28" y1="129" x2="458" y2="129" stroke="#1b202c" stroke-width="1"/>
+    <circle cx="33" cy="145.5" r="2.6" fill="#f59e0b"/>
+    <text x="46" y="150" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">CLUB</text>
+    <text x="458" y="150" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">UDAAN — Aeromodelling &amp; Robotics</text>
+    <line x1="28" y1="162" x2="458" y2="162" stroke="#1b202c" stroke-width="1"/>
+    <circle cx="33" cy="178.5" r="2.6" fill="#a78bfa"/>
+    <text x="46" y="183" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">SYSTEM</text>
+    <text x="458" y="183" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">macOS &amp; Linux  ·  Zsh</text>
+    <line x1="28" y1="195" x2="458" y2="195" stroke="#1b202c" stroke-width="1"/>
+    <circle cx="33" cy="211.5" r="2.6" fill="#34d399"/>
+    <text x="46" y="216" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">EDITORS</text>
+    <text x="458" y="216" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">VS Code, Neovim</text>
+    <circle cx="507" cy="79.5" r="2.6" fill="#38bdf8"/>
+    <text x="520" y="84" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">CORE LANGS</text>
+    <text x="932" y="84" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">TypeScript, JavaScript, Python, C++</text>
+    <line x1="502" y1="96" x2="932" y2="96" stroke="#1b202c" stroke-width="1"/>
+    <circle cx="507" cy="112.5" r="2.6" fill="#f59e0b"/>
+    <text x="520" y="117" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">3D &amp; WEBGL</text>
+    <text x="932" y="117" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">Three.js, React Three Fiber, WebGL</text>
+    <line x1="502" y1="129" x2="932" y2="129" stroke="#1b202c" stroke-width="1"/>
+    <circle cx="507" cy="145.5" r="2.6" fill="#34d399"/>
+    <text x="520" y="150" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">BACKEND</text>
+    <text x="932" y="150" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">FastAPI, Node.js, Express, REST</text>
+    <line x1="502" y1="162" x2="932" y2="162" stroke="#1b202c" stroke-width="1"/>
+    <circle cx="507" cy="178.5" r="2.6" fill="#a78bfa"/>
+    <text x="520" y="183" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">CLOUD &amp; DB</text>
+    <text x="932" y="183" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">Supabase, Firebase, Docker, Vercel</text>
+    <line x1="502" y1="195" x2="932" y2="195" stroke="#1b202c" stroke-width="1"/>
+    <circle cx="507" cy="211.5" r="2.6" fill="#38bdf8"/>
+    <text x="520" y="216" fill="#8892a4" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">FOCUS NOW</text>
+    <text x="932" y="216" text-anchor="end" fill="#f8fafc" font-size="14.5" font-weight="600" class="sans">Orbital Mechanics (SGP4) &amp; 3D Web</text>
+
+    <!-- Bottom Terminal Prompt Strip -->
+    <rect x="0" y="238" width="960" height="56" fill="#0e1118"/>
+    <line x1="0" y1="238" x2="960" y2="238" stroke="#242a38" stroke-width="1"/>
+    <text x="28" y="271" font-size="13.5" class="mono"><tspan fill="#34d399" font-weight="700">➜&#160;</tspan><tspan fill="#38bdf8" font-weight="700">~/codewith-kundan</tspan><tspan fill="#cbd5e1">&#160;&#160;git&#160;push&#160;origin&#160;main</tspan><tspan fill="#38bdf8" class="blink">&#160;█</tspan></text>
+    <g>
+    <rect x="740" y="256" width="18" height="10" rx="2.5" fill="#38bdf8"/>
+    <rect x="764" y="256" width="18" height="10" rx="2.5" fill="#a78bfa"/>
+    <rect x="788" y="256" width="18" height="10" rx="2.5" fill="#f59e0b"/>
+    <rect x="812" y="256" width="18" height="10" rx="2.5" fill="#34d399"/>
+    <rect x="836" y="256" width="18" height="10" rx="2.5" fill="#f87171"/>
+    <rect x="860" y="256" width="18" height="10" rx="2.5" fill="#f8fafc"/>
+    <rect x="884" y="256" width="18" height="10" rx="2.5" fill="#94a3b8"/>
+    <rect x="908" y="256" width="18" height="10" rx="2.5" fill="#242a38"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="958" height="292" rx="16" fill="none" stroke="#242a38" stroke-width="1.2"/>
+</svg>

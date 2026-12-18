@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 296" width="960" height="296">
+  <defs>
+    <linearGradient id="podSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.075"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes podSweep { 0% { transform: translateX(-120px) skewX(-18deg); } 35%, 100% { transform: translateX(300px) skewX(-18deg); } }
+      @keyframes busFlow { 0% { stroke-dashoffset: 36; opacity: 0.25; } 50% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0.25; } }
+      .pod-sheen { animation: podSweep 6.8s ease-in-out infinite; }
+      .bus-pulse { stroke-dasharray: 10 26; animation: busFlow 2.2s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="294" rx="16" fill="#0c0e13" stroke="#242a38" stroke-width="1.2"/>
+  <text x="28" y="33" fill="#8892a4" font-size="12" font-weight="700" letter-spacing="1.4" class="mono">02 // ARCHITECTURE &amp; TECH STACK</text>
+  <line x1="306" y1="29" x2="932" y2="29" stroke="#242a38" stroke-width="1"/>
+
+  <line x1="234" y1="163.0" x2="258" y2="163.0" stroke="#242a38" stroke-width="1.5"/>
+  <line x1="234" y1="163.0" x2="258" y2="163.0" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" class="bus-pulse" style="animation-delay: 0.0s;"/>
+  <circle cx="246.0" cy="163.0" r="3" fill="#131720" stroke="#38bdf8" stroke-width="1.3"/>
+  <line x1="468" y1="163.0" x2="492" y2="163.0" stroke="#242a38" stroke-width="1.5"/>
+  <line x1="468" y1="163.0" x2="492" y2="163.0" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" class="bus-pulse" style="animation-delay: 0.6s;"/>
+  <circle cx="480.0" cy="163.0" r="3" fill="#131720" stroke="#f59e0b" stroke-width="1.3"/>
+  <line x1="702" y1="163.0" x2="726" y2="163.0" stroke="#242a38" stroke-width="1.5"/>
+  <line x1="702" y1="163.0" x2="726" y2="163.0" stroke="#34d399" stroke-width="2" stroke-linecap="round" class="bus-pulse" style="animation-delay: 1.2s;"/>
+  <circle cx="714.0" cy="163.0" r="3" fill="#131720" stroke="#34d399" stroke-width="1.3"/>
+  <defs>
+    <clipPath id="podClip0"><rect x="24" y="56" width="210" height="214" rx="14"/></clipPath>
+  </defs>
+  <!-- 3D elevated pod shadow -->
+  <rect x="28" y="63" width="210" height="214" rx="14" fill="#000000" opacity="0.44"/>
+  <g clip-path="url(#podClip0)">
+    <rect x="24" y="56" width="210" height="214" rx="14" fill="#131720"/>
+    <!-- Top 3D colored rim light -->
+    <line x1="40" y1="57" x2="218" y2="57" stroke="#38bdf8" stroke-width="1.8" opacity="0.82"/>
+    <!-- Subtle diagonal sheen transition -->
+    <rect x="24" y="56" width="80" height="214" fill="url(#podSheen)" class="pod-sheen" style="animation-delay: 0s;"/>
+    <!-- Pod Header -->
+    <text x="38" y="84" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">01 // LANGUAGES</text>
+    <line x1="38" y1="96" x2="220" y2="96" stroke="#242a38" stroke-width="1"/>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="36" y="110" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="44" y1="110.8" x2="214" y2="110.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="48" cy="126" r="3" fill="#38bdf8"/>
+      <text x="60" y="130.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">TypeScript</text>
+      <text x="214" y="130" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Primary</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="36" y="148" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="44" y1="148.8" x2="214" y2="148.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="48" cy="164" r="3" fill="#38bdf8"/>
+      <text x="60" y="168.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">JavaScript</text>
+      <text x="214" y="168" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">ES2025</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="36" y="186" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="44" y1="186.8" x2="214" y2="186.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="48" cy="202" r="3" fill="#38bdf8"/>
+      <text x="60" y="206.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Python</text>
+      <text x="214" y="206" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Systems / API</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="36" y="224" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="44" y1="224.8" x2="214" y2="224.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="48" cy="240" r="3" fill="#38bdf8"/>
+      <text x="60" y="244.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">C / C++</text>
+      <text x="214" y="244" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Core</text>
+  </g>
+  <rect x="24" y="56" width="210" height="214" rx="14" fill="none" stroke="#242a38" stroke-width="1.1"/>
+  <defs>
+    <clipPath id="podClip1"><rect x="258" y="56" width="210" height="214" rx="14"/></clipPath>
+  </defs>
+  <!-- 3D elevated pod shadow -->
+  <rect x="262" y="63" width="210" height="214" rx="14" fill="#000000" opacity="0.44"/>
+  <g clip-path="url(#podClip1)">
+    <rect x="258" y="56" width="210" height="214" rx="14" fill="#131720"/>
+    <!-- Top 3D colored rim light -->
+    <line x1="274" y1="57" x2="452" y2="57" stroke="#f59e0b" stroke-width="1.8" opacity="0.82"/>
+    <!-- Subtle diagonal sheen transition -->
+    <rect x="258" y="56" width="80" height="214" fill="url(#podSheen)" class="pod-sheen" style="animation-delay: 1.2s;"/>
+    <!-- Pod Header -->
+    <text x="272" y="84" fill="#f59e0b" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">02 // FRONTEND &amp; 3D</text>
+    <line x1="272" y1="96" x2="454" y2="96" stroke="#242a38" stroke-width="1"/>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="270" y="110" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="278" y1="110.8" x2="448" y2="110.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="282" cy="126" r="3" fill="#f59e0b"/>
+      <text x="294" y="130.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">React 19</text>
+      <text x="448" y="130" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">UI Engine</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="270" y="148" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="278" y1="148.8" x2="448" y2="148.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="282" cy="164" r="3" fill="#f59e0b"/>
+      <text x="294" y="168.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Three.js</text>
+      <text x="448" y="168" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">3D WebGL</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="270" y="186" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="278" y1="186.8" x2="448" y2="186.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="282" cy="202" r="3" fill="#f59e0b"/>
+      <text x="294" y="206.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Vite</text>
+      <text x="448" y="206" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Bundler</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="270" y="224" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="278" y1="224.8" x2="448" y2="224.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="282" cy="240" r="3" fill="#f59e0b"/>
+      <text x="294" y="244.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Tailwind CSS</text>
+      <text x="448" y="244" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Styling</text>
+  </g>
+  <rect x="258" y="56" width="210" height="214" rx="14" fill="none" stroke="#242a38" stroke-width="1.1"/>
+  <defs>
+    <clipPath id="podClip2"><rect x="492" y="56" width="210" height="214" rx="14"/></clipPath>
+  </defs>
+  <!-- 3D elevated pod shadow -->
+  <rect x="496" y="63" width="210" height="214" rx="14" fill="#000000" opacity="0.44"/>
+  <g clip-path="url(#podClip2)">
+    <rect x="492" y="56" width="210" height="214" rx="14" fill="#131720"/>
+    <!-- Top 3D colored rim light -->
+    <line x1="508" y1="57" x2="686" y2="57" stroke="#34d399" stroke-width="1.8" opacity="0.82"/>
+    <!-- Subtle diagonal sheen transition -->
+    <rect x="492" y="56" width="80" height="214" fill="url(#podSheen)" class="pod-sheen" style="animation-delay: 2.4s;"/>
+    <!-- Pod Header -->
+    <text x="506" y="84" fill="#34d399" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">03 // BACKEND &amp; API</text>
+    <line x1="506" y1="96" x2="688" y2="96" stroke="#242a38" stroke-width="1"/>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="504" y="110" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="512" y1="110.8" x2="682" y2="110.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="516" cy="126" r="3" fill="#34d399"/>
+      <text x="528" y="130.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">FastAPI</text>
+      <text x="682" y="130" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Python Async</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="504" y="148" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="512" y1="148.8" x2="682" y2="148.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="516" cy="164" r="3" fill="#34d399"/>
+      <text x="528" y="168.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Node.js</text>
+      <text x="682" y="168" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Runtime</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="504" y="186" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="512" y1="186.8" x2="682" y2="186.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="516" cy="202" r="3" fill="#34d399"/>
+      <text x="528" y="206.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Express</text>
+      <text x="682" y="206" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">REST API</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="504" y="224" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="512" y1="224.8" x2="682" y2="224.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="516" cy="240" r="3" fill="#34d399"/>
+      <text x="528" y="244.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">JWT / Auth</text>
+      <text x="682" y="244" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Security</text>
+  </g>
+  <rect x="492" y="56" width="210" height="214" rx="14" fill="none" stroke="#242a38" stroke-width="1.1"/>
+  <defs>
+    <clipPath id="podClip3"><rect x="726" y="56" width="210" height="214" rx="14"/></clipPath>
+  </defs>
+  <!-- 3D elevated pod shadow -->
+  <rect x="730" y="63" width="210" height="214" rx="14" fill="#000000" opacity="0.44"/>
+  <g clip-path="url(#podClip3)">
+    <rect x="726" y="56" width="210" height="214" rx="14" fill="#131720"/>
+    <!-- Top 3D colored rim light -->
+    <line x1="742" y1="57" x2="920" y2="57" stroke="#a78bfa" stroke-width="1.8" opacity="0.82"/>
+    <!-- Subtle diagonal sheen transition -->
+    <rect x="726" y="56" width="80" height="214" fill="url(#podSheen)" class="pod-sheen" style="animation-delay: 3.6s;"/>
+    <!-- Pod Header -->
+    <text x="740" y="84" fill="#a78bfa" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">04 // CLOUD &amp; OPS</text>
+    <line x1="740" y1="96" x2="922" y2="96" stroke="#242a38" stroke-width="1"/>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="738" y="110" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="746" y1="110.8" x2="916" y2="110.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="750" cy="126" r="3" fill="#a78bfa"/>
+      <text x="762" y="130.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Supabase</text>
+      <text x="916" y="130" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Postgres</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="738" y="148" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="746" y1="148.8" x2="916" y2="148.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="750" cy="164" r="3" fill="#a78bfa"/>
+      <text x="762" y="168.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Firebase</text>
+      <text x="916" y="168" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Hosting</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="738" y="186" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="746" y1="186.8" x2="916" y2="186.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="750" cy="202" r="3" fill="#a78bfa"/>
+      <text x="762" y="206.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Docker</text>
+      <text x="916" y="206" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Containers</text>
+      <!-- Recessed 3D tactile tech keycap -->
+      <rect x="738" y="224" width="186" height="32" rx="8" fill="#0a0d12" stroke="#1b202c" stroke-width="1"/>
+      <line x1="746" y1="224.8" x2="916" y2="224.8" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="750" cy="240" r="3" fill="#a78bfa"/>
+      <text x="762" y="244.5" fill="#f8fafc" font-size="13" font-weight="600" class="sans">Vercel</text>
+      <text x="916" y="244" text-anchor="end" fill="#5a6478" font-size="10.2" class="mono">Edge Deploy</text>
+  </g>
+  <rect x="726" y="56" width="210" height="214" rx="14" fill="none" stroke="#242a38" stroke-width="1.1"/>
+</svg>
