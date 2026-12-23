@@ -61,7 +61,7 @@
   <g transform="translate(478, 50)">
     <rect x="0" y="0" width="218" height="65" rx="11" fill="#131720" stroke="#242a38" stroke-width="1"/>
     <text x="16" y="21" fill="#5a6478" font-size="10.5" font-weight="700" class="mono">TOTAL COMMITS</text>
-    <text x="16" y="50" fill="#38bdf8" font-size="26" font-weight="800" class="mono" id="commit_data">259</text>
+    <text x="16" y="50" fill="#38bdf8" font-size="26" font-weight="800" class="mono" id="commit_data">260</text>
 
     <rect x="234" y="0" width="218" height="65" rx="11" fill="#131720" stroke="#242a38" stroke-width="1"/>
     <text x="250" y="21" fill="#5a6478" font-size="10.5" font-weight="700" class="mono">REPOS · FOLLOWERS</text>
@@ -69,11 +69,11 @@
 
     <rect x="0" y="77" width="452" height="65" rx="11" fill="#131720" stroke="#242a38" stroke-width="1"/>
     <text x="16" y="98" fill="#5a6478" font-size="10.5" font-weight="700" class="mono">LINES OF CODE ON GITHUB (AUTO-SYNCED)</text>
-    <text x="16" y="128" fill="#f8fafc" font-size="22" font-weight="800" class="mono" id="loc_data">142,413</text>
+    <text x="16" y="128" fill="#f8fafc" font-size="22" font-weight="800" class="mono" id="loc_data">326,155</text>
     <text x="164" y="127" font-size="13.5" font-weight="700" class="mono">
-      <tspan fill="#34d399" id="loc_add">+203,953</tspan>
+      <tspan fill="#34d399" id="loc_add">+421,179</tspan>
       <tspan fill="#5a6478">  |  </tspan>
-      <tspan fill="#f87171" id="loc_del">-61,540</tspan>
+      <tspan fill="#f87171" id="loc_del">-95,024</tspan>
     </text>
 
     <g transform="translate(0, 154)">
